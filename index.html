@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Jersey+10&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Krona+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Parense de manos</title>
+</head>
+
+<body>
+
+<header> 
+    <div class="Primero">
+    <img src="logo.png" class="logo"> 
+    <h1>¡Anotate y participá por una <br> entrada GRATIS!</h1>
+    <p>A pedido del público, abrimos SORTEO para <br> poder asistir al evento de manera <br> TOTALMENTE GRATUITA.</p>
+    <a href="#formulario" class="btn-rojo" style="text-decoration: none; display: inline-block;">Anotarme</a>
+    </div>
+</header>
+
+<section class="frase">
+        <div class="mancha">
+            <p class="texto">
+                Por decisión unánime, no hay LÍMITE DE CUPOS <br> 
+                para participar del sorteo pero sí de TIEMPO
+            </p>
+        </div>
+    </section>
+    
+<section class="info-evento" id="info">
+    <div class="columna">
+        <div class="Listadatos">
+        <h1>Información del evento</h1>
+        <p><strong>Ubicación:</strong> Estadio Monumental de River</p>
+        <p><strong>Fecha:</strong> 21/12/2026</p>
+        <p><strong>Hora:</strong> 21:00 hs</p>
+        <p><strong>Apertura:</strong> 19:00 hs</p>
+        <p><strong>Cantidad de asientos disponibles:</strong> 24.000</p>
+        </div>
+    </div>
+
+    <div class="columna">
+        <div class="marco-azul">
+            <img src="mapa.png" width="650">
+            <br>
+            <a href="https://www.google.com/maps/place/Club+Atlético+River+Plate/data=!4m2!3m1!1s0x95bcb43ae5dde0ed:0x79bbb6038fd01b0c?sa=X&ved=1t:242&ictx=111" target="_blank">Abrir en Google Maps</a>
+        </div>
+    </div>
+</section>
+
+<section class="seccion-contador">
+    <div class="contenedor-centrado">
+        <h1 class="titulo-limite">EL TIEMPO LÍMITE SE ACABA EN</h1>
+        <p class="numeros-krona">01 : 04 : 43</p>
+        <div class="etiquetas-tiempo">
+            <span>Días</span>
+            <span>Horas</span>
+            <span>Minutos</span>
+        </div>
+    </div>
+</section>
+
+<section class="peleadores" id="peleadores">
+    <div class="peleas1">
+            <img src="CosmicMernuel.png">
+            <img src="GeroMazza.png">
+            <img src="BanksGabino.png">
+            <img src="DairiEspe.png">
+    </div>
+    <div class="peleas2">
+            <img src="CotyCarito.png">
+            <img src="FlorMica.png">
+            <img src="CokerPerxas.png">
+            <img src="MaraPepi.png">
+    </div>
+</section>
+
+<section class="frase">
+        <div class="mancha">
+            <p class="texto">
+                No se confíen y aprovechen esta <br> oportunidad ÚNICA.
+            </p>
+        </div>
+ </section>
+
+<section class="reels" id="reels">
+    <h1>REVIVE LOS MEJORES MOMENTOS!</h1>
+    <div class="contenedor-reels">
+        <div class="reel-card"><img src="reel.png"></div>
+        <div class="reel-card"><img src="reel2.png"></div>
+        <div class="reel-card"><img src="reel3.png"></div>
+        <div class="reel-card"><img src="reel4.png"></div>
+        <div class="reel-card"><img src="reel5.png"></div>
+        <div class="reel-card"><img src="reel6.png"></div>
+        <div class="reel-card"><img src="reel7.png"></div>
+        <div class="reel-card"><img src="reel8.png"></div>
+        <div class="reel-card"><img src="reel9.png"></div>
+    </div>
+</section>
+
+<section class="inscripcion" id="formulario">
+    <h1 class="titulo-form">Completá tus datos y participá por una entrada gratis <br> para el EVENTO DEL AÑO</h1>
+    
+    <form class="formulario" id="miFormulario">
+        <div class="fila-nombre">
+            <div class="campo">
+                <label>Nombre completo:</label>
+                <div class="inputs-nombre">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="text" placeholder="Apellido" required>
+                </div>
+            </div>
+        </div>
+
+        <div class="campo">
+            <label>Correo electrónico:</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="campo">
+            <label>Cantante favorito del LineUp</label>
+            <select id="cantante" required>
+                <option value="" disabled selected>Seleccionar</option>
+                <option value="duki">Tussywarriors</option>
+                <option value="tiago">Maria Becerra</option>
+                <option value="nicky">Un poco de ruido</option>
+                <option value="nicky">Duki</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn-confirmar">Confirmar</button>
+    </form>
+
+</section>
+
+<footer class="footer">
+    <div class="footer-izquierda">
+        <img src="logoparense.png" class="logo-mini">
+        <div class="redes">
+            <img src="instagram.png" class="icono-red">
+            <img src="twitter.png" class="icono-red">
+        </div>
+    </div>
+
+    <nav class="footer-links">
+        <a href="#info">Información del evento</a>
+        <a href="#peleadores">Combates</a>
+        <a href="#reels">Clips</a>
+    </nav>
+
+    <div class="footer-derecha">
+        <img src="kick.png" class="logo-kick">
+    </div>
+</footer>
+
+</body>
+</html>

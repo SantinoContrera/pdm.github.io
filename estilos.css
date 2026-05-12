@@ -1,0 +1,347 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-image: url('fondo.png');
+    background-repeat: repeat-y; 
+    background-size: 100% auto; 
+}
+
+header{
+    background-image: url(fondoheader.png);
+    background-size: 100% auto;
+    background-position: center top;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    padding-left: 10%;
+    padding-top: 83px; 
+}
+
+.Primero {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    width: fit-content;  
+    max-width: 650px;
+}
+
+h1 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700; 
+    font-size: 45px;
+    color: white;
+    text-align: center; 
+    line-height: 1.2;  
+    margin-left: 0%;   
+    margin-top: 40px;
+}
+
+p {
+    font-family: 'Jersey 10', serif; 
+    font-size: 40px; 
+    color: white;
+    text-align: center;
+    line-height: 1.2;
+    margin-left: 0%;
+    margin-top: 12px;
+}
+
+.btn-rojo {
+    background-color: #D10C31; 
+    color: white;
+    border-radius: 35px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 18px 90px;
+    font-size: 1.6rem;;
+}
+
+.frase {
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    padding: 90px 0;       
+    padding-top: 170px;
+    padding-bottom: 270px;
+}
+
+.mancha {
+    background-image: url('mancha.png'); 
+    background-size: contain;   
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 120px 150px;      
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 900px;         
+}
+
+.texto {
+    font-family: 'Jersey 10', serif;
+    font-size: 36px;
+    color: white;
+    text-align: center;
+    line-height: 1.2;
+    margin: 0; 
+}
+
+.logo { 
+    width: 440px; 
+}
+
+.info-evento {
+    background-image: url('Rectangle.png'); 
+    background-size: cover; 
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    gap: clamp(40px, 20vw, 400px); 
+    padding: 80px 0;
+    color: white;
+    background-color: #050505;
+}
+
+.columna h2 { 
+    font-size: 40px; 
+    margin-bottom: 20px; 
+}
+
+.columna p { 
+    font-family: 'Inter', sans-serif; 
+    font-size: 20px; 
+    text-align: left;
+    margin: 10px 0; 
+}
+
+.marco-azul {
+    border: 3px solid #0047FF; 
+    padding: 15px;
+}
+
+.Listadatos p {
+    text-align: left !important;
+    font-family: 'Inter', sans-serif !important; 
+    font-size: 22px;
+    margin: 12px 0;
+    color: white;
+}
+
+.Listadatos p strong {
+    font-family: 'Jersey 10', serif !important;
+    font-size: 32px;
+    font-weight: normal; 
+    margin-right: 10px;
+}
+
+.seccion-contador {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;     
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+
+.titulo-limite {
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    letter-spacing: 5px;
+    margin-bottom: 50px; 
+}
+
+.numeros-krona {
+    font-family: 'Krona One', sans-serif;
+    font-size: 120px; 
+    margin: 0;
+    line-height: 1;
+    letter-spacing: 30px;
+    margin-top: 30px;
+}
+
+.etiquetas-tiempo {
+    display: flex;
+    justify-content: center;
+    gap: clamp(40px, 20vw, 410px);
+    font-family: 'Inter', sans-serif;
+    font-size: 30px;
+    color: #888;
+    margin-top: 40px;
+}
+
+.peleadores {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    position: relative; 
+}
+
+.peleas1, .peleas2 {
+    background-image: url(fondos.negros.png);
+    background-size: cover; 
+    background-position: center;
+    display: grid;
+    grid-template-columns: repeat(2, auto); 
+    gap: 40px;
+    justify-content: center; 
+    align-content: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.peleas2 {
+    display: none; 
+}
+
+.reels {
+    background-image: url('fondoreels.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 797px; 
+    width: 100%;
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor-reels { display: flex;       
+    overflow-x: auto;        
+    gap: 25px;               
+    width: 95%;             
+    padding: 20px;
+    scrollbar-width: auto;   
+    cursor: grab;
+
+}
+
+.contenedor-reels::-webkit-scrollbar {
+    background-color: rgba(255, 255, 255, 0.1); 
+}
+
+.contenedor-reels::-webkit-scrollbar-thumb {
+    background: #D10C31; 
+    border-radius: 10px;
+}
+
+.titulo-form {
+    padding-top: 200px;
+    font-size: 35px;
+}
+
+/* FORMULARIO */
+.inscripcion {
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formulario {
+    width: 60%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 40px;
+}
+
+.formulario label {
+    display: block;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.inputs-nombre {
+    display: flex;
+    gap: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    background-color: #D9D9D9;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+}
+
+.btn-confirmar {
+    background-color: #D10C31;
+    color: white;
+    border: none;
+    padding: 20px;
+    border-radius: 40px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    align-self: center;
+    width: 300px;
+}
+
+.footer {
+    margin-top: 100px;
+    background: linear-gradient(0deg, #001242, #000); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%; 
+    min-height: 150px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-izquierda, .footer-links { 
+    display: flex; 
+    align-items: center; 
+    gap: 25px; 
+}
+
+.footer-links a { 
+    color: white; 
+    text-decoration: none; 
+    font-family: 'Inter', sans-serif; 
+    font-size: 18px; 
+}
+
+.logo-mini { width: 120px; } 
+
+.logo-kick { width: 85px; } 
+
+.icono-red { 
+    width: 50px; 
+}
+
+@media (max-width: 1200px) {
+    .info-evento { gap: 100px; }
+    .etiquetas-tiempo { gap: 120px; }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header, .Primero, .info-evento, .peleadores {
+    overflow: hidden; 
+}
+
+.Primero {
+    max-width: 90%;
+}
